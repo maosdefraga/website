@@ -13,7 +13,7 @@ export class HomePage {
   constructor(private router: Router) {}
 
   irParaColecao() {
-    this.router.navigate(['/velas']);
+    this.router.navigate(['/sabões']);
   }
 
   irParaSobre() {
