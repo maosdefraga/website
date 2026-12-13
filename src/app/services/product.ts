@@ -1,3 +1,4 @@
+
 import { Injectable, inject, signal } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 
@@ -10,7 +11,7 @@ export interface Product {
   image: string;
   description: string;
   size: string;
-  images?: string[]; 
+  images?: string[];
   composition: string[];
   benefits: string[];
 }
@@ -24,24 +25,24 @@ export class ProductService {
   private candles = signal<Product[]>([]);
 
   constructor() {
-      this.http.get<Product[]>('/data/soaps.json')
-        .subscribe({
-          next: data => this.soaps.set(data),
-          error: err => console.error('Erro ao carregar soaps.json:', err)
-        });
+    this.http.get<Product[]>('data/soaps.json')
+      .subscribe({
+        next: data => this.soaps.set(data),
+        error: err => console.error('Erro ao carregar soaps.json:', err)
+      });
 
-      this.http.get<Product[]>('/data/arranjos.json')
-        .subscribe({
-          next: data => this.arrangements.set(data),
-          error: err => console.error('Erro ao carregar arranjos.json:', err)
-        });
+    this.http.get<Product[]>('data/arranjos.json')
+      .subscribe({
+        next: data => this.arrangements.set(data),
+        error: err => console.error('Erro ao carregar arranjos.json:', err)
+      });
 
-      this.http.get<Product[]>('/data/candles.json')
-        .subscribe({
-          next: data => this.candles.set(data),
-          error: err => console.error('Erro ao carregar candles.json:', err)
-        });
-    }
+    this.http.get<Product[]>('data/candles.json')
+      .subscribe({
+        next: data => this.candles.set(data),
+        error: err => console.error('Erro ao carregar candles.json:', err)
+      });
+  }
 
   getByType(type: ProductType): Product[] {
     switch (type) {
