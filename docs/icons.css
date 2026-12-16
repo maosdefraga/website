@@ -1,10 +1,10 @@
 @font-face {
   font-family: 'sports-icons';
-  src:  url('fonts/sports-icons.eot?e3u71z');
-  src:  url('fonts/sports-icons.eot?e3u71z#iefix') format('embedded-opentype'),
-        url('fonts/sports-icons.ttf?e3u71z') format('truetype'),
-        url('fonts/sports-icons.woff?e3u71z') format('woff'),
-        url('fonts/sports-icons.svg?e3u71z#sports-icons') format('svg');
+  src:  url('fonts/sports-icons.eot?aw1lml');
+  src:  url('fonts/sports-icons.eot?aw1lml#iefix') format('embedded-opentype'),
+    url('fonts/sports-icons.ttf?aw1lml') format('truetype'),
+    url('fonts/sports-icons.woff?aw1lml') format('woff'),
+    url('fonts/sports-icons.svg?aw1lml#sports-icons') format('svg');
   font-weight: normal;
   font-style: normal;
   font-display: block;
@@ -28,7 +28,7 @@
 .icon-phone:before {
   content: "\e942";
 }
-.icon-envelop:before {
+.icon-envelop1:before {
   content: "\e945";
 }
 .icon-arrow-up:before {
@@ -39,7 +39,6 @@
 }
 .icon-castor-bean:before {
   content: "\e900";
-  width: 1rem;
 }
 .icon-coconut:before {
   content: "\e901";
@@ -55,4 +54,7 @@
 }
 .icon-olives:before {
   content: "\e905";
+}
+.icon-whatsapp:before {
+  content: "\e906";
 }

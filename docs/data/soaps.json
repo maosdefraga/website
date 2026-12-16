@@ -10,7 +10,7 @@
         "description": "Sabonete 100% natural",
         "size": "120g",
         "composition": "",
-        "benefits": ""
+        "benefits": "+termos técnicos"
     },
     {
         "id": 2,
@@ -23,7 +23,7 @@
         "description": "a",
         "size": "120g",
         "rotulagem INCI": "Olea europaea oil, cocos nucifera oil, helianthus annuus oil, aqua, sodium hydroxide, silk peptide powder, sodium chloride, rosa canina fruit oil, tocopherol, citric acid",
-        "composition": "Azeite extra virgem, óleo de coco, óleo de girassol bio , óleo essencial de arruda e sal do Himalaia. Elaborado pelo método a quente (hot process).",
+        "composition": "Azeite extra virgem, óleo de coco, óleo de girassol bio, óleo essencial de arruda e sal do Himalaia. Elaborado pelo método a quente (hot process).",
         "benefits": "Cicatrizante e energético"
     },
     {
