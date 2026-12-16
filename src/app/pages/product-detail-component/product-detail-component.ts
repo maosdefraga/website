@@ -38,7 +38,7 @@ export class ProductDetailComponent {
 
   categoryLabel = {
     soap: 'Os Nossos Sabões',
-    arrangement: 'Os Nossos Arranjos',
+    arrangement: 'Os nossos Aromatizadores',
     candle: 'As Nossas Velas'
   }[this.type];
 
